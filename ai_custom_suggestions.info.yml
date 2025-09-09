@@ -1,0 +1,7 @@
+name: 'AI Custom Suggestions'
+type: module
+description: 'Custom AI Content Suggestions plugins for SEO.'
+package: 'AI'
+core_version_requirement: ^10 || ^11
+dependencies:
+  - ai_content_suggestions
